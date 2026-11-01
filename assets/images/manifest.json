@@ -1,0 +1,110 @@
+{
+  "aluthgama-banner": {
+    "width": 3556,
+    "height": 2000,
+    "original": "assets/images/designs/aluthgama-banner.png",
+    "sha256": "0e4847b9126ff86f3c0dd3ba2463a84cc02a149d38dbadd0bcf8a3e114818041"
+  },
+  "food-fiesta-post-ek": {
+    "width": 1587,
+    "height": 2245,
+    "original": "assets/images/designs/food-fiesta-post-ek.jpg",
+    "sha256": "366f870e48085020981da312742a32cfb263564e2a73612cc10f3cd70421c1ed"
+  },
+  "grade-6-interview": {
+    "width": 2000,
+    "height": 2000,
+    "original": "assets/images/designs/grade-6-interview.png",
+    "sha256": "21d0634ec6166e1a02e211a618d22a3403847cbf93f77b91e73e81385ec59a33"
+  },
+  "i3-promo-post1": {
+    "width": 509,
+    "height": 720,
+    "original": "assets/images/designs/i3-promo-post1.jpg",
+    "sha256": "a764909bd14b4a4b0fe9feee2ee6416e6540fd87b1236560d76c28761d951ca9"
+  },
+  "ipl-2023-banner-4": {
+    "width": 1080,
+    "height": 1350,
+    "original": "assets/images/designs/ipl-2023-banner-4.png",
+    "sha256": "05b0e1bfe4f62e5975b57c9703aa5d23b42bbb6dc2a786faa760ade81b0eaf72"
+  },
+  "pool-hut-food-menu": {
+    "width": 595,
+    "height": 842,
+    "original": "assets/images/designs/pool-hut-food-menu.png",
+    "sha256": "00ca82b40b1365162cd5b7dc108df597a6cce35330430998e99d8215de7eee19"
+  },
+  "slithm-polo-shirt-blue-mockup-blue": {
+    "width": 3000,
+    "height": 2000,
+    "original": "assets/images/designs/slithm-polo-shirt-blue-mockup-blue.jpg",
+    "sha256": "e025073a78f69d15a7984eb541e458348f03c2e6f9f3911551cb2c1e19c4d82f"
+  },
+  "tour-post-client-testimonial": {
+    "width": 1080,
+    "height": 1350,
+    "original": "assets/images/designs/tour-post-client-testimonial.png",
+    "sha256": "3fa34a23e16a4ba4869d1fc612f8777093d5b1f51c13060e5f0e03d7dfdcbf53"
+  },
+  "tour-post": {
+    "width": 1080,
+    "height": 1350,
+    "original": "assets/images/designs/tour-post.png",
+    "sha256": "c209bd3f36ecde50017643507fe22d4101fd534a207a80ab2d892538a76f068b"
+  },
+  "e-commerce-style-promo-video-sample": {
+    "width": 1440,
+    "height": 900,
+    "original": "assets/images/video-thumbnails/e-commerce-style-promo-video-sample.png",
+    "sha256": "4658607d39acb8d0741474778d0379a67aec741de503931b765f7b081f6b09a7"
+  },
+  "e-commerce-ui-mockup-and-vector-animation": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/e-commerce-ui-mockup-and-vector-animation.png",
+    "sha256": "1363ba7cd3fb51aaaea2527080963e1d2afe41dbf69d02c4ed4135632f11d90f"
+  },
+  "e-commerce-vector-animation": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/e-commerce-vector-animation.png",
+    "sha256": "9265dc2c06157bfb9e4ba604fd57740a1570c31df23d611cda0ab7d9eb0d29be"
+  },
+  "intro-video-for-a-mental-well-being-organization": {
+    "width": 1440,
+    "height": 900,
+    "original": "assets/images/video-thumbnails/intro-video-for-a-mental-well-being-organization.png",
+    "sha256": "831ea338dd9f660d9e355f2999848516953e3ddf0996ee0b10062669c4ce949c"
+  },
+  "knife-promo-short-video": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/knife-promo-short-video.png",
+    "sha256": "052ef55dfcb9803c38b4b5f4ab325f6965888ab16d953e53ab1acc03ad03a72a"
+  },
+  "promo-video-for-a-digital-marketing-agency": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/promo-video-for-a-digital-marketing-agency.png",
+    "sha256": "0960de26981890c7d101ef50ab050a3a7db177354b2aa9d076fcc79cc5d626ef"
+  },
+  "promo-video-for-hotel-booking-site": {
+    "width": 1440,
+    "height": 900,
+    "original": "assets/images/video-thumbnails/promo-video-for-hotel-booking-site.png",
+    "sha256": "310d9c7dbbbc197eaba70a5831cc8fa028f3b49a308abcbf15dab0d9c7757874"
+  },
+  "tiktok-youtube-gaming-reels": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/tiktok-youtube-gaming-reels.png",
+    "sha256": "33f389549b7ba978c48ca9ea08bdb2395743b1699fb2046a74de9d48432570b7"
+  },
+  "website-promo-video": {
+    "width": 1536,
+    "height": 1024,
+    "original": "assets/images/video-thumbnails/website-promo-video.png",
+    "sha256": "5b8c26c3ee5addaf589a6e8ea6a3dece538552ff79acc8b297e76d9fc4cbb839"
+  }
+}
