@@ -4,20 +4,20 @@ An independent designer, video editor and developer’s personal portfolio. Meno
 
 ## Experience
 
-- A layered opening built from real project artwork, with pointer and scroll parallax.
-- A pinned, reversible three-project sequence for design, motion and digital work.
-- A curated collection of all **23 existing entries**: 9 video/motion, 9 design and 5 digital products.
+- A clean personal opening with Menaka’s chosen portrait, large typography and subtle portrait parallax.
+- A pinned visual archive with original artwork moving at different depths as the visitor scrolls.
+- Six selected projects initially, with access to all **23 existing entries**: 9 video/motion, 9 design and 5 digital products.
 - Category filters, search, gallery/index views and direct project links.
 - Full-resolution artwork previews, keyboard navigation and previous/next project controls.
 - Click-to-load YouTube embeds, with a direct YouTube fallback if the player does not load.
-- A personal introduction, grouped services and existing email, WhatsApp and GitHub links.
+- A personal introduction, grouped skills, résumé-based experience and education, and personal email, WhatsApp and GitHub links.
 - Mobile layouts, native scrolling, reduced-motion support and visible keyboard focus.
 
 ## Content organization
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Personal introduction, featured projects, about, services and contact |
+| `index.html` | Personal introduction, visual archive, collection, skills, experience, education and contact |
 | `js/data.js` | Original 18 creative records and original media URLs; retained unchanged |
 | `js/catalog.js` | Display names, descriptions, five digital projects and collection order |
 | `js/main.js` | Filtering, project viewer, navigation and animation |
@@ -25,6 +25,7 @@ An independent designer, video editor and developer’s personal portfolio. Meno
 | `assets/images/designs/` | Original design artwork, unchanged |
 | `assets/images/video-thumbnails/` | Original video thumbnails, unchanged |
 | `assets/images/optimized/` | Smaller WebP copies in three sizes |
+| `assets/images/personal/` | The portrait selected by Menaka |
 | `assets/fonts/` | Locally hosted fonts and their licenses |
 
 Original studio logos are preserved in `assets/logos/`. The personal site uses a separate MP monogram.
@@ -37,7 +38,7 @@ No install or build step is required. From this folder, run:
 python -m http.server 4173 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:4173/` in your browser. A server provides the most consistent behavior for embedded media and clipboard controls.
+Open `http://127.0.0.1:4173/` in your browser. A server provides the most consistent behavior for embedded media.
 
 ## Netlify
 

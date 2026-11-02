@@ -3,104 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#efeee8">
-  <title>Menaka Perera — Designer, Editor & Developer</title>
-  <meta name="description" content="The personal portfolio of Menaka Perera. Designer, video editor, developer and owner of Meno Pixels, based in Sri Lanka. Explore selected creative and digital work.">
-  <meta property="og:title" content="Menaka Perera — Beyond the frame.">
-  <meta property="og:description" content="Film. Design. Digital. A collection of work by Menaka Perera, Sri Lanka.">
+  <meta name="theme-color" content="#f9f9f6">
+  <title>Menaka Perera — Creative & Developer</title>
+  <meta name="description" content="Menaka Perera’s personal portfolio. Video editor, graphic designer, Computer Science undergraduate at NSBM Green University, and owner of Meno Pixels.">
+  <meta property="og:title" content="Menaka Perera — Creative & Developer">
+  <meta property="og:description" content="Design, video and digital work. Get to know Menaka Perera.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/designs/slithm-polo-shirt-blue-mockup-blue.jpg">
+  <meta property="og:image" content="https://menaka-perera.netlify.app/assets/images/personal/menaka-perera.png">
   <link rel="icon" href="assets/logos/personal-monogram.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/fonts/instrument-serif.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/data.js" defer></script>
   <script src="js/catalog.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#work">Skip to selected work</a>
-  <div class="page-progress" aria-hidden="true"><span></span></div>
-  <header class="site-header" id="header">
-    <a href="#home" class="wordmark" aria-label="Menaka Perera home"><span class="brand-symbol" aria-hidden="true">m<span>p</span></span><span>MENAKA<br>PERERA<span class="brand-period">✳</span></span></a>
-    <div class="header-location"><span class="live-dot"></span> INDEPENDENT CREATIVE<br><span class="muted">BASED IN SRI LANKA</span></div>
-    <nav aria-label="Main navigation" class="desktop-nav"><a href="#work">Work <sup>23</sup></a><a href="#about">About</a><a class="contact-nav" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></nav>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+  <a class="skip-link" href="#work">Skip to my work</a>
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Main navigation"><a class="nav-home" href="#home" aria-label="Menaka Perera home">mp.</a><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button></nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">My work</a><a href="#about">About me</a><a href="#experience">Experience</a><a href="#contact">Let’s talk ↗</a></nav>
   </header>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">Selected work <span>01</span></a><a href="#archive">All projects <span>02</span></a><a href="#about">About me <span>03</span></a><a href="#contact">Let’s talk <span>↗</span></a><p>MENAKA PERERA · SRI LANKA</p></nav>
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-topline mono"><span>MENAKA PERERA — SELECTED PORTFOLIO</span><span>DESIGN / MOTION / CODE</span></div>
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <div class="hero-kicker"><span class="small-cross" aria-hidden="true">✳</span> A DIFFERENT WAY OF SEEING.</div>
-          <h1 id="hero-title"><span class="line"><span>Beyond</span></span><span class="line"><span>the <em>frame.</em></span></span></h1>
-          <div class="hero-intro"><span class="intro-rule" aria-hidden="true"></span><p>I’m Menaka. I turn ideas into <br>moving images, memorable design<br>and digital experiences.</p></div>
-          <a href="#work" class="round-link hero-link"><span class="circle-arrow" aria-hidden="true">↘</span><span>Explore my work<span class="link-sub">A FEW THINGS I’VE PUT INTO THE WORLD</span></span></a>
-        </div>
-        <div class="hero-art" aria-label="A composition of Menaka Perera’s selected work">
-          <div class="art-guide guide-horizontal" aria-hidden="true"></div><div class="art-guide guide-vertical" aria-hidden="true"></div>
-          <div class="art-coordinate coordinate-top mono" aria-hidden="true">FIG. 001 — A WORK IN MOTION</div>
-          <div class="art-coordinate coordinate-bottom mono" aria-hidden="true">INDEPENDENT PERSPECTIVE / SRI LANKA</div>
-          <button class="art-piece art-back" data-project="10" aria-label="View IPL cricket design"><img src="assets/images/optimized/ipl-2023-banner-4-800.webp" alt="IPL cricket campaign design" width="800" height="1000"><span class="piece-label mono">SPORT / DESIGN</span></button>
-          <button class="art-piece art-main" data-project="11" aria-label="View SLITHM apparel identity"><img src="assets/images/optimized/slithm-polo-shirt-blue-mockup-blue-1280.webp" alt="SLITHM blue polo shirt brand mockup" width="1280" height="960" fetchpriority="high"><span class="piece-label mono">SLITHM — BRAND VISUALS <span>↗</span></span></button>
-          <button class="art-piece art-front" data-project="0" aria-label="Play e-commerce promo"><img src="assets/images/optimized/e-commerce-style-promo-video-sample-800.webp" alt="E-commerce video project" width="800" height="450"><span class="play-disc" aria-hidden="true">▶</span><span class="piece-label mono">PICTURES THAT MOVE</span></button>
-          <span class="art-asterisk" aria-hidden="true">✳</span>
-          <span class="art-note">a little outside<br>the ordinary.</span>
-        </div>
+      <h1 id="hero-title">Menaka<span class="sr-only"> Perera</span><span class="hero-dot" aria-hidden="true">.</span></h1>
+      <div class="hero-content">
+        <div class="hero-intro"><p class="hello">Hi, I’m Menaka Perera.</p><h2>A creative eye.<br>A curious mind.</h2><p>I design, edit and build.<br>Based in Sri Lanka.</p><a href="#work" class="arrow-link">Discover my work <span aria-hidden="true">↘</span></a></div>
+        <div class="portrait-wrap"><div class="portrait-frame"><img src="assets/images/personal/menaka-perera.png" alt="Menaka Perera" width="1254" height="1254" fetchpriority="high"></div><div class="portrait-caption"><span>Designer. Editor. Developer.</span><span aria-hidden="true">↗</span></div></div>
+        <div class="hero-right"><span class="availability"><i aria-hidden="true"></i> Open to opportunities</span><p>Computer Science student. <br>Owner of <a href="https://menopixels.studio/" target="_blank" rel="noopener noreferrer">Meno Pixels ↗</a>. <br>Always making something.</p><a href="#about" class="round-arrow" aria-label="Get to know Menaka">↓</a></div>
       </div>
-      <div class="hero-footer mono"><span><span class="live-dot"></span> AVAILABLE FOR SELECT PROJECTS</span><a href="#work">SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a><span id="local-time">SRI LANKA / UTC +5:30</span></div>
+    </section>
+    <section class="intro section-width" id="about" aria-labelledby="intro-heading">
+      <p class="eyebrow" data-reveal>A little about me</p>
+      <h2 id="intro-heading" class="word-reveal">I bring a designer’s eye and a developer’s curiosity to everything I make.</h2>
+      <div class="intro-bottom"><p>I’m a BSc (Hons) Computer Science undergraduate at NSBM Green University. Alongside my studies, I create videos and visuals, build websites, and run my creative studio, Meno Pixels.</p><a href="#experience" class="button button-dark">My background <span aria-hidden="true">↗</span></a></div>
     </section>
 
-    <section class="work-intro section-pad" id="work" aria-labelledby="work-heading">
-      <div class="section-meta mono"><span>01 / SELECTED WORK</span><span>AN EYE FOR DETAIL. A FEEL FOR WHAT’S NEXT.</span></div>
-      <div class="section-heading"><h2 id="work-heading" data-reveal>Made to<br><em>make you look.</em></h2><div class="section-aside"><p>A selection across moving images,<br>visual identities and digital products.</p><a href="#archive" class="text-link">View the full collection <span>↗</span></a></div></div>
-    </section>
-
-    <section class="film-sequence" aria-label="Featured project sequence">
-      <div class="film-stage">
-        <div class="film-background" aria-hidden="true"><span>SELECTED</span><span>WORKS</span></div>
-        <div class="film-topline mono"><span><span class="record-dot"></span> THE SELECTED CUT</span><span class="frame-counter">FRAME <span id="frame-number">001</span> / 120</span><button class="quiet-button" id="motion-toggle" aria-pressed="false">REDUCE MOTION <span aria-hidden="true">◌</span></button></div>
-        <div class="feature-panels">
-          <article class="feature-panel is-active" data-feature="0">
-            <div class="feature-copy"><span class="mono feature-number">01 / 03 — BRAND & DESIGN</span><h3>Wear the <br><em>identity.</em></h3><p>SLITHM apparel visuals. <br>A brand, taken off the screen.</p><button data-project="11" class="text-link">Explore the design <span>↗</span></button></div>
-            <button class="feature-image feature-shirt" data-project="11" aria-label="Open SLITHM apparel design"><img src="assets/images/optimized/slithm-polo-shirt-blue-mockup-blue-1280.webp" alt="SLITHM blue apparel mockup" width="1280" height="960"><span class="image-open" aria-hidden="true">↗</span><span class="image-caption mono">SLITHM / APPAREL VISUAL</span></button>
-          </article>
-          <article class="feature-panel" data-feature="1" inert>
-            <div class="feature-copy"><span class="mono feature-number">02 / 03 — EDITING & MOTION</span><h3>Every frame. <br><em>A feeling.</em></h3><p>E-commerce in motion. <br>Product, pace and a reason to watch.</p><button data-project="2" class="text-link">Play the project <span>↗</span></button></div>
-            <button class="feature-image feature-motion" data-project="2" aria-label="Play e-commerce UI animation"><img src="assets/images/optimized/e-commerce-ui-mockup-and-vector-animation-1280.webp" alt="E-commerce interface and vector animation" width="1280" height="720"><span class="feature-play" aria-hidden="true">▶</span><span class="image-caption mono">E-COMMERCE / UI & VECTOR ANIMATION</span></button>
-          </article>
-          <article class="feature-panel" data-feature="2" inert>
-            <div class="feature-copy"><span class="mono feature-number">03 / 03 — DIGITAL PRODUCTS</span><h3>Go somewhere <br><em>unexpected.</em></h3><p>WanderRoute. <br>A personalised route through Sri Lanka.</p><button data-project="18" class="text-link">Explore the product <span>↗</span></button></div>
-            <button class="feature-image feature-digital" data-project="18" aria-label="Explore WanderRoute"><div class="route-art" aria-hidden="true"><span class="route-brand">WanderRoute<span>↗</span></span><span class="route-tag mono">LESS PLANNING. MORE WANDERING.</span><svg class="route-map" viewBox="0 0 500 360" fill="none"><path class="route-line" d="M60 295C120 280 125 190 192 215S235 335 290 251S225 146 303 104S351 145 417 59" stroke="currentColor" stroke-width="3" stroke-dasharray="8 8"/><circle cx="60" cy="295" r="7" fill="currentColor"/><circle cx="192" cy="215" r="7" fill="currentColor"/><circle cx="303" cy="104" r="7" fill="currentColor"/><circle cx="417" cy="59" r="10" fill="currentColor"/></svg><span class="route-destination">Your next<br><em>somewhere.</em></span><span class="route-footer mono">SRI LANKA, YOUR WAY <span>01 — ∞</span></span></div><span class="image-open" aria-hidden="true">↗</span></button>
-          </article>
-        </div>
-        <div class="film-bottom"><div class="feature-tabs" aria-label="Featured projects"><button data-feature-jump="0" class="is-active" aria-label="Show brand and design project" aria-pressed="true"><span>01</span><i></i><span>DESIGN</span></button><button data-feature-jump="1" aria-label="Show editing and motion project" aria-pressed="false"><span>02</span><i></i><span>MOTION</span></button><button data-feature-jump="2" aria-label="Show digital product" aria-pressed="false"><span>03</span><i></i><span>DIGITAL</span></button></div><a href="#archive" class="mono">ALL WORK <span>↗</span></a></div>
+    <section class="visual-world" aria-labelledby="visual-heading">
+      <div class="visual-stage">
+        <div class="visual-title"><h2 id="visual-heading">Ideas into<br><span>something real.</span></h2><p>A few pieces from my world.</p></div>
+        <button class="floating-work float-one" data-project="10" aria-label="View IPL 2023 cricket campaign"><img src="assets/images/optimized/ipl-2023-banner-4-800.webp" alt="IPL 2023 cricket campaign" width="800" height="1000" loading="lazy"></button>
+        <button class="floating-work float-two" data-project="11" aria-label="View SLITHM apparel identity"><img src="assets/images/optimized/slithm-polo-shirt-blue-mockup-blue-800.webp" alt="SLITHM apparel identity" width="800" height="600" loading="lazy"></button>
+        <button class="floating-work float-three" data-project="14" aria-label="View Food Fiesta event campaign"><img src="assets/images/optimized/food-fiesta-post-ek-800.webp" alt="Food Fiesta event campaign" width="800" height="1100" loading="lazy"></button>
+        <button class="floating-work float-four" data-project="2" aria-label="Play e-commerce UI animation"><img src="assets/images/optimized/e-commerce-ui-mockup-and-vector-animation-800.webp" alt="E-commerce UI motion project" width="800" height="450" loading="lazy"><span class="float-play" aria-hidden="true">▶</span></button>
+        <a class="world-link" href="#work">Explore the collection <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <section class="archive section-pad" id="archive" aria-labelledby="archive-heading">
-      <span id="designs" class="anchor-alias"></span><span id="projects" class="anchor-alias"></span>
-      <div class="section-meta mono"><span>02 / THE COLLECTION</span><span>23 PROJECTS. DIFFERENT WAYS TO MAKE AN IMPACT.</span></div>
-      <div class="section-heading"><h2 id="archive-heading" data-reveal>A curious mind.<br><em>A lot of output.</em></h2><div class="archive-tools"><button id="view-toggle" class="view-toggle" aria-pressed="false" aria-label="Switch to list view"><span class="grid-icon" aria-hidden="true">▦</span><span>Index view</span></button></div></div>
-      <div class="archive-controls"><div class="filters" role="group" aria-label="Filter projects"><button class="is-active" data-filter="all" aria-pressed="true">All work <sup>23</sup></button><button data-filter="video" aria-pressed="false">Motion <sup>9</sup></button><button data-filter="design" aria-pressed="false">Design <sup>9</sup></button><button data-filter="digital" aria-pressed="false">Digital <sup>5</sup></button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Find a project" aria-label="Search projects" autocomplete="off"></label></div>
-      <p class="result-status sr-only" id="result-status" aria-live="polite"></p>
-      <div class="project-grid" id="portfolioGrid"></div>
-      <div class="empty-state" id="empty-state" hidden><p>No projects match that search.</p><button class="text-link" id="reset-search">Reset filters <span>↗</span></button></div>
-      <div class="archive-bottom mono"><span id="archive-count">23 / 23 PROJECTS</span><a href="#contact">SOMETHING IN MIND? LET’S MAKE IT. <span>↗</span></a></div>
+    <section class="work section-width" id="work" aria-labelledby="work-heading">
+      <span id="archive" class="anchor-alias"></span><span id="designs" class="anchor-alias"></span><span id="projects" class="anchor-alias"></span>
+      <div class="section-heading"><div><p class="eyebrow" data-reveal>Selected & collected</p><h2 id="work-heading" data-reveal>My work.</h2></div><p>Moving images. Visual stories.<br>Things you can actually use.</p></div>
+      <div class="archive-controls"><div class="filters" role="group" aria-label="Filter projects"><button class="is-active" data-filter="all" aria-pressed="true">All work <span>23</span></button><button data-filter="video" aria-pressed="false">Video & motion <span>9</span></button><button data-filter="design" aria-pressed="false">Design <span>9</span></button><button data-filter="digital" aria-pressed="false">Web & digital <span>5</span></button></div><button id="view-toggle" class="view-toggle" aria-label="Switch to list view" aria-pressed="false"><span aria-hidden="true">☷</span><span>List view</span></button></div>
+      <div class="search-row"><label class="search-box"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Find a project" aria-label="Search projects" autocomplete="off"></label><p id="archive-count">23 projects</p></div>
+      <p class="sr-only" id="result-status" aria-live="polite"></p><div class="project-grid" id="portfolioGrid"></div>
+      <div class="empty-state" id="empty-state" hidden><p>No matching projects.</p><button id="reset-search" class="button button-dark">Reset filters ↗</button></div>
+      <div class="collection-more"><button id="show-all" class="button button-outline">Explore all 23 projects <span aria-hidden="true">↓</span></button></div>
     </section>
 
-    <section class="about section-pad" id="about" aria-labelledby="about-heading">
-      <div class="section-meta mono"><span>03 / THE PERSON BEHIND THE PIXELS</span><span>MENAKA PERERA</span></div>
-      <div class="about-layout"><div class="about-art" aria-hidden="true"><div class="orbital-type">ALWAYS<br><em>in the</em><br>MAKING<span class="orbit-asterisk">✳</span></div><span class="mono about-art-note">CREATIVE INSTINCT. TECHNICAL CURIOSITY.</span></div><div class="about-copy"><h2 id="about-heading" data-reveal>One mind.<br><em>Many mediums.</em></h2><p class="about-lead">I’m Menaka Perera, a designer, editor and developer from Sri Lanka. I’m a Computer Science undergraduate and the owner of Meno Pixels, my creative studio.</p><p>This is my personal collection of work across video editing, visual design, motion graphics and full-stack development. Sometimes I’m finding the right cut. Sometimes I’m turning an idea into a working product. Always, I’m caring about the details.</p><a class="text-link" href="https://github.com/menogt" target="_blank" rel="noopener noreferrer">Meet the developer side <span>↗</span></a></div></div>
-      <div class="services" id="services"><div class="services-heading mono">WHAT I CAN HELP WITH <span>↓</span></div><details open><summary><span class="service-index">01</span><span>Film & motion</span><span class="service-plus" aria-hidden="true">+</span></summary><div class="service-body"><p>Video editing, motion graphics, promotional films, short-form content and social media storytelling.</p><span>Premiere Pro / After Effects / CapCut / Filmora</span></div></details><details><summary><span class="service-index">02</span><span>Design & identity</span><span class="service-plus" aria-hidden="true">+</span></summary><div class="service-body"><p>Brand visuals, campaign graphics, posters, menus, thumbnails, photo editing and retouching.</p><span>Photoshop / Canva / Visual direction</span></div></details><details><summary><span class="service-index">03</span><span>Web & digital</span><span class="service-plus" aria-hidden="true">+</span></summary><div class="service-body"><p>Full-stack websites, booking platforms, interactive experiences and digital products.</p><span>React / Next.js / Astro / TypeScript / Tailwind / Supabase</span></div></details><details><summary><span class="service-index">04</span><span>AI & automation</span><span class="service-plus" aria-hidden="true">+</span></summary><div class="service-body"><p>AI-powered tools, conversational features and practical workflow automation.</p><span>Groq / Claude API / Make.com / Node.js / REST APIs</span></div></details></div>
-    </section>
+    <section class="capabilities" id="services" aria-labelledby="services-heading"><div class="section-width"><div class="section-heading"><div><p class="eyebrow" data-reveal>What I bring to the table</p><h2 id="services-heading" data-reveal>Creative work.<br>Practical skills.</h2></div></div><div class="service-list"><details open><summary><span>Video & motion</span><span aria-hidden="true">+</span></summary><div class="service-content"><p>Long-form edits, short-form content and motion graphics. From finding the right rhythm to delivering the final cut.</p><p class="service-tools">Premiere Pro · After Effects · CapCut</p></div></details><details><summary><span>Graphic design</span><span aria-hidden="true">+</span></summary><div class="service-content"><p>Social media posts, campaign graphics, brand visuals, menus and promotional design.</p><p class="service-tools">Photoshop · Canva</p></div></details><details><summary><span>Websites & online stores</span><span aria-hidden="true">+</span></summary><div class="service-content"><p>Shopify store setup and customisation, WordPress websites, and custom digital products.</p><p class="service-tools">Shopify · WordPress · React · TypeScript</p></div></details><details><summary><span>Digital tools & marketing</span><span aria-hidden="true">+</span></summary><div class="service-content"><p>Basic Meta Ads setup and management, Python, and AI-powered features for web projects.</p><p class="service-tools">Meta Ads · Python · Groq API</p></div></details></div></div></section>
 
-    <section class="contact section-pad" id="contact" aria-labelledby="contact-heading"><div class="section-meta mono"><span>04 / YOUR NEXT GOOD IDEA</span><span><span class="live-dot"></span> OPEN TO COLLABORATION</span></div><a class="contact-headline" href="mailto:menopixels@gmail.com"><h2 id="contact-heading">Let’s make<br><em>something</em> <span class="contact-arrow" aria-hidden="true">↗</span><br>worth a look.</h2></a><div class="contact-bottom"><p>Have a project, a question,<br>or a wonderfully strange idea?</p><div class="contact-links"><a href="mailto:menopixels@gmail.com">menopixels@gmail.com <span>↗</span></a><a href="https://wa.me/94773268999" target="_blank" rel="noopener noreferrer">Talk on WhatsApp <span>↗</span></a></div><button class="copy-email" id="copy-email" aria-label="Copy email address">COPY EMAIL <span aria-hidden="true">⧉</span></button></div><p class="sr-only" id="copy-status" aria-live="polite"></p></section>
+    <section class="background section-width" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><div><p class="eyebrow" data-reveal>The path so far</p><h2 id="experience-heading" data-reveal>Learning.<br>Making. Growing.</h2></div><p>Experience that shapes<br>how I think and work.</p></div><div class="resume-layout"><h3>Experience</h3><div class="timeline"><article><div class="timeline-top"><h4>Operations Officer</h4><span>Feb — Apr 2026</span></div><p class="organisation">Modern Mark Development</p></article><article><div class="timeline-top"><h4>Video Editor & Graphic Designer</h4><span>Mar 2023 — 2025</span></div><p class="organisation">Freelance</p><p>Edited long-form and short-form content, including short videos and motion graphics for Sunstar.lk. Designed social media posts and promotional visuals.</p></article></div></div><div class="resume-layout education"><h3>Education</h3><div class="timeline"><article><div class="timeline-top"><h4>BSc (Hons) Computer Science</h4><span>2026 — Present</span></div><p class="organisation">NSBM Green University</p></article><article><div class="timeline-top"><h4>G.C.E. Advanced Level</h4><span>2022 — 2024</span></div><p class="organisation">Bandarawela Central College</p><p>Commerce stream, English medium.<br>Economics — A · ICT — B · Accounting — C</p></article><article><div class="timeline-top"><h4>G.C.E. Ordinary Level</h4><span>2011 — 2022</span></div><p class="organisation">Sri Dewananda National College</p><p>Bilingual medium. A passes in ICT, English, Buddhism and Mathematics.</p></article></div></div><div class="personal-note"><p>From Bandarawela, Sri Lanka.</p><p>Fluent in English & Sinhala.</p></div></section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading"><div class="section-width"><p class="eyebrow" data-reveal>Good things start with a conversation.</p><a class="contact-title" href="mailto:menakaperera903@gmail.com"><h2 id="contact-heading">Let’s make<br>something <span>good.</span></h2><span class="contact-arrow" aria-hidden="true">↗</span></a><div class="contact-bottom"><a href="mailto:menakaperera903@gmail.com">menakaperera903@gmail.com <span>↗</span></a><a href="https://wa.me/94773268999" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a><a href="https://github.com/menogt" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></div></section>
   </main>
-  <footer class="site-footer"><a href="#home" class="footer-brand">MENAKA PERERA<span>✳</span></a><div class="footer-line mono"><span>© <span id="copyright-year">2026</span> MENAKA PERERA</span><span>PERSONAL PORTFOLIO / OWNER OF MENO PIXELS</span><a href="#home">BACK TO TOP <span>↑</span></a></div></footer>
-  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span class="mono" id="dialog-category">PROJECT</span><button class="dialog-close" aria-label="Close project">CLOSE <span aria-hidden="true">×</span></button></div><div class="dialog-content" id="dialog-content"></div><div class="dialog-bottom"><button id="previous-project" aria-label="Previous project">← <span>Previous</span></button><span class="mono" id="dialog-counter"></span><button id="next-project" aria-label="Next project"><span>Next</span> →</button></div></dialog>
-  <div class="cursor-label" aria-hidden="true">VIEW ↗</div>
-  <noscript><div class="noscript-note">JavaScript is needed for the interactive collection. <a href="https://github.com/menogt/menaka-my--portfolio/tree/main/assets/images">Browse the original project images</a> or <a href="mailto:menopixels@gmail.com">contact Menaka</a>.</div></noscript>
+  <footer class="site-footer section-width"><a href="#home" class="footer-name">Menaka Perera.</a><p>© <span id="copyright-year">2026</span> · Made in Sri Lanka.</p><button id="motion-toggle" aria-pressed="false">Reduce motion</button><a href="#home" class="back-top" aria-label="Back to top">↑</a></footer>
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span id="dialog-category">Project</span><button class="dialog-close" aria-label="Close project">Close <span aria-hidden="true">×</span></button></div><div id="dialog-content" class="dialog-content"></div><div class="dialog-bottom"><button id="previous-project" aria-label="Previous project">← <span>Previous</span></button><span id="dialog-counter"></span><button id="next-project" aria-label="Next project"><span>Next</span> →</button></div></dialog>
+  <noscript><p class="noscript-note">To explore the interactive project collection, please enable JavaScript. You can also <a href="mailto:menakaperera903@gmail.com">email me</a>.</p></noscript>
 </body>
 </html>
