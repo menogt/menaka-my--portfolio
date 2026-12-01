@@ -1,0 +1,119 @@
+.section {
+  padding: clamp(72px, 9vw, 120px) var(--gutter) clamp(56px, 7vw, 88px);
+  border-top: 1px solid var(--faint);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.introBand {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 340px);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.eyebrow {
+  font-size: var(--size-eyebrow);
+  font-stretch: var(--stretch-ui);
+  letter-spacing: var(--track-eyebrow);
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.introHeading {
+  font-size: var(--size-section);
+  font-weight: var(--w-bold);
+  font-stretch: var(--stretch-display);
+  letter-spacing: var(--track-display);
+  line-height: 1.02;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+
+.introText {
+  font-size: clamp(16px, 1.25vw, 18px);
+  line-height: 1.6;
+  color: var(--muted-strong);
+  max-width: 56ch;
+}
+
+.inlineLink {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+  transition: color var(--t-link) var(--ease-ui);
+}
+
+.inlineLink:hover {
+  color: var(--accent-hover);
+}
+
+.metaRow {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: var(--w-medium);
+  color: var(--ink);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--faint-strong);
+  background: var(--surface);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #36c26d;
+}
+
+.metaText {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.portraitFigure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--faint-strong);
+  background: var(--surface);
+}
+
+.caption {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .introBand {
+    grid-template-columns: 1fr;
+  }
+
+  .portraitFigure {
+    max-width: 320px;
+  }
+}

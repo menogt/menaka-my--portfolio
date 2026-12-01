@@ -1,0 +1,123 @@
+/* Obsidian Studio design tokens: deep charcoal surfaces, warm ivory type,
+   and vermilion coral accents. 3D hardware materials live in src/lib/keyboard.ts. */
+:root {
+  /* colour */
+  --bg: #0e0f12;
+  --surface: #16181e;
+  --surface-hover: #1e212a;
+  --surface-deep: #090a0d;
+  --ink: #f4f1ea;
+  --ink-hover: #ffffff;
+  --muted: rgba(244, 241, 234, 0.68);
+  --muted-strong: rgba(244, 241, 234, 0.84);
+  --faint: rgba(244, 241, 234, 0.12);
+  --faint-strong: rgba(244, 241, 234, 0.24);
+  --whisper: rgba(244, 241, 234, 0.56);
+  --accent: #ff5c39;
+  --accent-hover: #ff7557;
+  --on-ink: #0e0f12;
+  --ghost-hover: rgba(244, 241, 234, 0.08);
+  --shade: rgba(9, 10, 13, 0.84);
+  --shade-soft: rgba(9, 10, 13, 0.44);
+  --shade-none: rgba(9, 10, 13, 0);
+  --heading-shadow: 0 4px 40px rgba(0, 0, 0, 0.55);
+  --label-halo: 0 0 16px #090a0d, 0 0 8px rgba(9, 10, 13, 0.92), 0 0 2px #090a0d;
+  --leader: linear-gradient(90deg, rgba(244, 241, 234, 0.08), rgba(244, 241, 234, 0.62));
+
+  /* typography */
+  --sans: "Instrument Sans", system-ui, sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --serif-soft: "SOFT" 100;
+  --size-em: 0.94em;
+  --track-em: -0.035em;
+  --w-text: 400;
+  --w-medium: 550;
+  --w-bold: 600;
+  --w-serif: 600;
+  --stretch-display: 95%;
+  --stretch-heading: 93.5%;
+  --stretch-text: 94%;
+  --stretch-body: 93%;
+  --stretch-ui: 95%;
+  --stretch-nav: 100%;
+
+  --size-display: clamp(44px, 6.2vw, 104px);
+  --size-heading: clamp(32px, 3.2vw, 52px);
+  --size-section: clamp(30px, 3.6vw, 56px);
+  --size-lede: clamp(14px, 1.15vw, 17px);
+  --size-closer: clamp(15px, 1.2vw, 18px);
+  --size-brand: 25px;
+  --size-vibe: 1em;
+  --size-button: 15px;
+  --size-button-small: 13px;
+  --size-body: 15px;
+  --size-nav: 14px;
+  --size-cue: 13px;
+  --size-label: 13px;
+  --size-label-note: 12px;
+  --size-eyebrow: 12px;
+  --size-footnote: 12px;
+
+  --track-display: -0.022em;
+  --track-heading: -0.015em;
+  --track-ui: -0.01em;
+  --track-eyebrow: 0.04em;
+  --lh-display: 0.95;
+  --lh-heading: 0.98;
+  --lh-lede: 1.45;
+  --lh-body: 1.55;
+  --lh-label: 1.25;
+
+  /* spacing */
+  --gutter: clamp(16px, 4vw, 56px);
+  --max-width: 1240px;
+  --nav-pad: 18px;
+  --nav-gap: 32px;
+  --hero-top: 9.5vh;
+  --final-top: 12vh;
+  --hero-cta-bottom: 5.5vh;
+  --panel-bottom: 9vh;
+  --panel-key-top: 16vh;
+  --panel-bottom-phone: 5vh;
+  --panel-width: 360px;
+  --panel-width-wide: 400px;
+  --panel-pool: -60px -90px;
+  --gap-lede: 14px;
+  --gap-heading: 14px;
+  --gap-eyebrow: 12px;
+  --gap-closer: 16px;
+  --gap-cta: 26px;
+  --gap-buttons: 12px;
+  --gap-cue: 14px;
+  --footnote-bottom: 22px;
+  --scroll-length: 780vh;
+  --measure-lede: 36em;
+
+  /* controls */
+  --button-h: 44px;
+  --button-pad: 22px;
+  --button-h-small: 36px;
+  --button-pad-small: 16px;
+  --radius-pill: 999px;
+  --radius-card: 12px;
+  --radius-sm: 6px;
+  --lift-hover: -1px;
+
+  /* callouts */
+  --leader-length: 46px;
+  --leader-gap: 12px;
+  --label-inset-right: 58px;
+  --label-gap: 2px;
+  --label-plate: #0e0f12;
+  --label-plate-pad: 4px;
+  --label-plate-radius: 3px;
+
+  /* motion */
+  --ease-ui: ease;
+  --t-button: 0.25s;
+  --t-link: 0.2s;
+  --t-nudge: 1.8s;
+  --nudge: 4px;
+
+  --phone: 760px;
+}

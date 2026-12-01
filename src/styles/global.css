@@ -1,0 +1,79 @@
+@import "./tokens.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-stretch: var(--stretch-text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* the preloader owns the screen until it lands on the hero */
+body.is-locked {
+  overflow: hidden;
+}
+
+body.dialog-open {
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+em {
+  font-family: var(--serif);
+  font-style: normal;
+  font-weight: var(--w-serif);
+  font-variation-settings: var(--serif-soft);
+  font-stretch: normal;
+  font-size: var(--size-em);
+  letter-spacing: var(--track-em);
+  color: var(--accent);
+}
+
+a[href],
+button:not(:disabled),
+summary,
+select,
+label[for] {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
